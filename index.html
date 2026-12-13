@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cartes d’identité des indicateurs – J2</title>
+<style>
+:root{--bg:#f6f1ea;--card:#fff;--tx:#222;--mu:#666;--ln:#e3d9cc;--n:#2C3E50;--c1:#E67E22;--c2:#2E86C1;--c3:#1E8449;--c4:#8E44AD;--g:#1E8449;--o:#E67E22;--r:#C0392B;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1f24;--card:#262a31;--tx:#eee;--mu:#aab;--ln:#3a3f48;--n:#e8eef4;--c1:#d9741a;--c2:#2b78ad;--c3:#23904f;--c4:#8a4aa8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1f24;--card:#262a31;--tx:#eee;--mu:#aab;--ln:#3a3f48;--n:#e8eef4;--c1:#d9741a;--c2:#2b78ad;--c3:#23904f;--c4:#8a4aa8;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Arial,Helvetica,sans-serif;line-height:1.45}
+main{max-width:780px;margin:0 auto;padding:18px 16px 40px}
+h1{color:var(--n);margin:.2em 0 0;font-size:26px}.sub{color:var(--c1);margin:0 0 14px}
+.intro{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;font-size:14px}.intro p{margin:6px 0}
+h2{color:var(--n);font-size:18px;margin:28px 0 10px}h2 span{font-weight:bold}
+h2.q1 span{color:var(--c1)}h2.q2 span{color:var(--c2)}h2.q3 span{color:var(--c3)}h2.q4 span{color:var(--c4)}
+.card{background:var(--card);border:2px solid var(--c1);border-radius:12px;overflow:hidden;margin:12px 0}
+.card.q2{border-color:var(--c2)}.card.q3{border-color:var(--c3)}.card.q4{border-color:var(--c4)}
+.card h3{margin:0;padding:10px 14px;color:#fff;font-size:17px;background:var(--c1)}
+.card.q2 h3{background:var(--c2)}.card.q3 h3{background:var(--c3)}.card.q4 h3{background:var(--c4)}
+div.r{display:grid;grid-template-columns:130px 1fr;gap:10px;padding:8px 14px;border-bottom:1px solid var(--ln);font-size:14px}div.r:last-child{border:0}
+.r b{font-size:11px;text-transform:uppercase;color:var(--mu);padding-top:2px}.r p{margin:0}
+.d{display:inline-block;width:11px;height:11px;border-radius:50%;margin:0 2px 0 0;vertical-align:-1px}.d.g{background:var(--g)}.d.o{background:var(--o)}.d.r{background:var(--r)}
+@media (max-width:520px){div.r{grid-template-columns:1fr;gap:2px}}
+@media print{body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card,.intro{break-inside:avoid}h2{break-after:avoid}main{padding:0}}
+@page{size:A4;margin:12mm}
+</style>
+</head>
+<body>
+<main>
+<h1>Cartes d’identité des indicateurs</h1>
+<p class="sub">Journée 2 · Anticiper et piloter l’activité</p>
+<div class="intro"><p>Une fiche par indicateur, dans l’ordre de la journée, avec les chiffres de « La Pizzeria du Port » : <b>la question</b> que je me pose, <b>la formule</b>, <b>mon exemple</b> chiffré, <b>le voyant</b> et <b>que faire si ça dérape</b>.</p>
+<p><i class="d g"></i> tout va bien · <i class="d o"></i> à surveiller · <i class="d r"></i> à corriger. Les repères chiffrés sont ceux de la pizzeria du port : à adapter à votre établissement.</p>
+<p><b>Le mois étudié : juillet.</b> Prévu : 3 900 commandes × 16,40 € HT = 63 960 € de CA. Réel : 3 700 commandes, 60 680 € de CA, EBE 9 480 €, résultat net 5 985 €. Charges fixes 29 000 € par mois · taux de MCV 67 %.</p></div>
+<h2 class="q1"><span>Question 1</span> Où vais-je cet été ?</h2>
+<article class="card q1"><h3>Prévisionnel</h3><div class="r"><b>La question</b><p>Où vais-je, et sur quelles hypothèses ? Mon activité sera-t-elle rentable et finançable ?</p></div><div class="r"><b>La formule</b><p>Hypothèses écrites (volume × prix, charges) → CR prévisionnel · trois versions : <i>historique</i> (N-1 + tendance), <i>activité</i> (commandes × ticket), <i>objectif</i> ((charges fixes + EBE visé) ÷ taux de MCV) · se complète du plan de financement (CAF, BFR), du budget de trésorerie et du bilan prévisionnel</p></div><div class="r"><b>Mon exemple</b><p>Juillet : 58 209 € (objectif) · 63 960 € (activité, version centrale) · 67 980 € (historique) · avec la mozzarella à +15 % : EBE prévu 12 340 €, food cost prévu 35,4 %</p></div><div class="r"><b>Le voyant</b><p><i class="d g"></i> trois versions chiffrées, hypothèses écrites · <i class="d o"></i> une seule version · <i class="d r"></i> des chiffres sans hypothèses, ou trop optimistes</p></div><div class="r"><b>Si ça dérape</b><p>Tester l’hypothèse la plus fragile (volume, prix d’achat) et refaire une version prudente ; s’appuyer sur la version activité devant le banquier.</p></div></article>
+<h2 class="q2"><span>Question 2</span> Pourquoi je m’écarte du cap ?</h2>
+<article class="card q2"><h3>Écart (mesurer et qualifier)</h3><div class="r"><b>La question</b><p>De combien je m’éloigne de mon prévisionnel, et est-ce grave ?</p></div><div class="r"><b>La formule</b><p>Écart en € = réel − prévu · écart en % = (réel − prévu) ÷ prévu × 100 · sur un produit (CA, marge, EBE), un écart positif est favorable ; sur une charge, c’est l’inverse</p></div><div class="r"><b>Mon exemple</b><p>Marge brute de juillet : 38 480 − 41 340 = −2 860 € · −2 860 ÷ 41 340 = −6,9 % : défavorable</p></div><div class="r"><b>Le voyant</b><p><i class="d g"></i> écart sous 5 % ou déjà expliqué · <i class="d o"></i> de 5 à 10 % · <i class="d r"></i> plus de 10 %, ou inexpliqué</p></div><div class="r"><b>Si ça dérape</b><p>Suivre la méthode : comparer, mesurer, qualifier, expliquer, prioriser. Ne pas réagir à un chiffre avant d’en connaître la cause.</p></div></article>
+<article class="card q2"><h3>Effet volume / effet prix-coût</h3><div class="r"><b>La question</b><p>Ma marge baisse : ai-je vendu moins, ou gagné moins sur chaque vente ?</p></div><div class="r"><b>La formule</b><p>Effet volume = (quantité réelle − quantité prévue) × marge unitaire prévue · effet prix/coût = (marge unitaire réelle − prévue) × quantité réelle · les deux effets additionnés = l’écart total</p></div><div class="r"><b>Mon exemple</b><p>(3 700 − 3 900) × 10,60 = −2 120 € (volume, 74 % de l’écart) · (10,40 − 10,60) × 3 700 = −740 € (coût de la mozzarella) · total −2 860 €</p></div><div class="r"><b>Le voyant</b><p><i class="d g"></i> cause principale identifiée et vérifiée · <i class="d o"></i> cause supposée, pas encore vérifiée · <i class="d r"></i> je traite la cause la plus visible au lieu de la plus lourde</p></div><div class="r"><b>Si ça dérape</b><p>Effet volume : fréquentation, organisation (ici la livraison sans livreur). Effet prix/coût : fournisseurs, fiches techniques, prix de vente.</p></div></article>
+<h2 class="q3"><span>Question 3</span> Pourquoi mon compte est tendu alors que je gagne ?</h2>
+<article class="card q3"><h3>CAF (capacité d’autofinancement)</h3><div class="r"><b>La question</b><p>Mon activité génère-t-elle assez d’argent pour rembourser mes dettes et investir seule ?</p></div><div class="r"><b>La formule</b><p>CAF = résultat net + dotations aux amortissements · ce n’est pas le solde bancaire : c’est une capacité de financement</p></div><div class="r"><b>Mon exemple</b><p>5 985 + 1 500 = 7 485 € · après 2 500 € de capital d’emprunt remboursé : il reste 4 985 €</p></div><div class="r"><b>Le voyant</b><p><i class="d g"></i> la CAF couvre largement le capital remboursé · <i class="d o"></i> elle le couvre juste · <i class="d r"></i> elle ne le couvre pas : j’emprunte pour rembourser</p></div><div class="r"><b>Si ça dérape</b><p>Augmenter l’EBE (prix, food cost, démarque, ventes), alléger les charges, réduire les dettes coûteuses ou rééchelonner l’emprunt.</p></div></article>
+<article class="card q3"><h3>BFR (besoin en fonds de roulement)</h3><div class="r"><b>La question</b><p>Combien d’argent dois-je avancer pour faire tourner mon activité, entre ce que je paie et ce que j’encaisse ?</p></div><div class="r"><b>La formule</b><p>BFR = stocks + créances clients − dettes fournisseurs · ce n’est pas une dépense, c’est un besoin de financement · positif : j’avance l’argent ; négatif : mes fournisseurs financent mon cycle</p></div><div class="r"><b>Mon exemple</b><p>3 000 + 6 000 − 22 000 = −13 000 € : une ressource · si le fournisseur passe à 15 jours (dettes 11 000 €), le BFR remonte à −2 000 €</p></div><div class="r"><b>Le voyant</b><p><i class="d g"></i> négatif ou stable · <i class="d o"></i> en hausse, mais couvert par la trésorerie · <i class="d r"></i> en hausse alors que la trésorerie baisse</p></div><div class="r"><b>Si ça dérape</b><p>Encaisser sans délai (plateforme, titres-restaurant), payer avec délai (négocier avec les fournisseurs), réduire les stocks.</p></div></article>
+<article class="card q3"><h3>Trésorerie</h3><div class="r"><b>La question</b><p>Combien ai-je vraiment en banque, et pourquoi pas autant que mon résultat ?</p></div><div class="r"><b>La formule</b><p>Variation de trésorerie ≈ CAF − variation du BFR − capital remboursé − investissements + nouveaux financements · si le BFR baisse, il libère de l’argent : on l’ajoute</p></div><div class="r"><b>Mon exemple</b><p>7 485 + 3 000 (BFR passé de −10 000 à −13 000) − 2 500 − 6 500 (four neuf) = +1 485 € · alors que le résultat net est de 5 985 €</p></div><div class="r"><b>Le voyant</b><p><i class="d g"></i> plus d’un mois de charges fixes en banque (29 000 €) · <i class="d o"></i> entre 2 semaines et 1 mois · <i class="d r"></i> moins de 2 semaines</p></div><div class="r"><b>Si ça dérape</b><p>Agir sur les trois robinets : la CAF (EBE), le BFR (délais, stocks) et les décaissements (étaler un investissement, financer par emprunt, rallonger un remboursement).</p></div></article>
+</main>
+</body>
+</html>
